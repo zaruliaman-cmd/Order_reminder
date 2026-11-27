@@ -1,0 +1,6 @@
+{
+  "name": "Order Reminder",
+  "description": "Aplikasi pengurusan pesanan pelanggan dengan peringatan penggera tepat jam 9:00 pagi dalam Bahasa Melayu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
